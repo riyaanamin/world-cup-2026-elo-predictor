@@ -1,0 +1,27 @@
+{
+  "n_simulations": 10000,
+  "champion_probability": {
+    "Spain": 0.3305,
+    "France": 0.281,
+    "Argentina": 0.2383,
+    "England": 0.1033,
+    "Norway": 0.0291,
+    "Switzerland": 0.0178
+  },
+  "finalist_probability": {
+    "Spain": 0.5265,
+    "Argentina": 0.4972,
+    "France": 0.4735,
+    "England": 0.2906,
+    "Norway": 0.1216,
+    "Switzerland": 0.0906
+  },
+  "semifinal_appearance_rate": {
+    "France": 1.0,
+    "Spain": 1.0,
+    "Argentina": 0.7618,
+    "England": 0.6444,
+    "Norway": 0.3556,
+    "Switzerland": 0.2382
+  }
+}
